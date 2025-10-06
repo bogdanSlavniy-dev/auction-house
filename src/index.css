@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+/* Nice card hover */
+.card-hover {
+  @apply transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-lg;
+}
